@@ -1,0 +1,44 @@
+# Credenciais e variáveis de ambiente
+.env
+*.env
+
+# Banco de dados
+*.db
+
+# Credenciais Google Cloud
+service_account.json
+
+# Dados exportados
+dados_condominios.json
+dados_condominios.xlsx
+dados_concessionaria_*.json
+mapeamento_banco.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Backups de patches
+backups/
+backups_*/
+*.backup.*
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+*.bat
+Thumbs.db
+desktop.ini
+
+# OS
+.DS_Store
